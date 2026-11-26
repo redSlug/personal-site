@@ -60,8 +60,7 @@
     "  vec3 col = mix(u_base, u_a, smoothstep(0.3, 0.85, f) * 0.85);",
     "  col = mix(col, u_b, smoothstep(0.35, 0.95, w.y) * 0.65);",
     "  col += pow(smoothstep(0.55, 0.95, f * 0.6 + w.x * 0.5), 3.0) * 0.18;",
-    "  float edge = uv.y + (fbm(vec2(uv.x * 2.5 + t, uv.y * 2.0)) - 0.5) * 0.12;",  // a soft, slightly uneven fade
-    "  gl_FragColor = vec4(col, smoothstep(0.0, 0.45, edge));",
+    "  gl_FragColor = vec4(col, 1.0);",
     "}"
   ].join("\n");
 
@@ -130,7 +129,7 @@
   palette();
   new MutationObserver(function () { palette(); frame(performance.now()); }).observe(document.documentElement, { attributes: true, attributeFilter: ["class"] });
 
-  function bandHeight() { return Math.ceil(hero.getBoundingClientRect().bottom + window.scrollY + 72); }
+  function bandHeight() { return window.innerHeight; }  // fixed full-viewport background
   function resize() {
     var dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     var cssH = bandHeight();
@@ -214,10 +213,11 @@
   function wake() { if (!running && !still && visible && !document.hidden) { running = true; requestAnimationFrame(loop); } }
 
   document.body.insertBefore(canvas, document.body.firstChild);
-  canvas.style.cssText = "position:absolute;top:0;left:0;width:100%;z-index:-1;display:block;pointer-events:none";
+  canvas.style.cssText = "position:fixed;top:0;left:0;width:100%;z-index:-1;display:block;pointer-events:none";
   frame(performance.now());
   if (window.ResizeObserver) new ResizeObserver(function () { frame(performance.now()); }).observe(hero);
-  if (still) { window.addEventListener("resize", function () { frame(performance.now()); }); return; }
+  window.addEventListener("resize", function () { frame(performance.now()); });
+  if (still) return;
   if (window.IntersectionObserver) {
     new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; wake(); }).observe(canvas);
   }
