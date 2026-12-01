@@ -3,7 +3,6 @@ import type { CollectionEntry } from "astro:content";
 import FormattedDate from "../components/FormattedDate.astro";
 import Layout from "../layouts/Base.astro";
 import H1 from "../components/H1.astro";
-import { SITE_TITLE } from "../consts";
 
 type Props = CollectionEntry<"blog">["data"];
 
@@ -15,7 +14,7 @@ const heroImage = (Astro.props as any).heroImage;
 
 ---
 
-<Layout title={`${SITE_TITLE} | ${title}`} description={description} image={heroImage}>
+<Layout title={title} description={description} image={heroImage}>
   <article class="my-16">
     <div class="title space-y-4">
       <H1>{title}</H1>
