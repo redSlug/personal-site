@@ -30,9 +30,9 @@ You built something and it's running on your own phone. That feels really good. 
 <figcaption>The Count in Japanese redesign running on my phone.</figcaption>
 </figure>
 
-## The repo
+## Automatic deploy + testing
 
-I made a public repo to show how to ship an app to both Android and iOS, to the Google Play Store and TestFlight, in parallel. I made it for my friend [Aparna](https://cranberrymuffin.io/#/blog). You can use it too: [example-mobile-dual-deploy on GitHub](https://github.com/redSlug/example-mobile-dual-deploy). Point your AI at it and have it deploy your app.
+I made a public repo to show how to ship an app to both Android and iOS, to the Google Play Store and TestFlight, in parallel. I made it for my friend [Aparna](https://cranberrymuffin.io/#/blog). You can use it too: [example-mobile-dual-deploy on GitHub](https://github.com/redSlug/example-mobile-dual-deploy). Point your AI at it and have it deploy your app. You could also have it use the latest tools to automatically stress test your app.
 
 ## Where to start
 
