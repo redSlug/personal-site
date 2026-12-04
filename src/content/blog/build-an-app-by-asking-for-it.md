@@ -32,7 +32,7 @@ You built something and it's running on your own phone. That feels really good. 
 
 ## The repo
 
-I made a public repo to show how to ship an app to both iOS and Android, to TestFlight and the Google Play Store, in parallel. I made it for my friend [Aparna](https://cranberrymuffin.io/#/blog). You can use it too: [example-mobile-dual-deploy on GitHub](https://github.com/redSlug/example-mobile-dual-deploy). Point your AI at it and have it deploy your app.
+I made a public repo to show how to ship an app to both Android and iOS, to the Google Play Store and TestFlight, in parallel. I made it for my friend [Aparna](https://cranberrymuffin.io/#/blog). You can use it too: [example-mobile-dual-deploy on GitHub](https://github.com/redSlug/example-mobile-dual-deploy). Point your AI at it and have it deploy your app.
 
 ## Where to start
 
