@@ -17,7 +17,7 @@ About a year ago I asked an AI to make an Android version of my iPhone app, and 
 
 ## How it used to go
 
-Building an app used to mean reading documentation, working through tutorials to understand syntax, and designing it from scratch. From there, it was just me + sometimes a friend too, writing code, debugging, and figuring things out through trial and error.
+Building an app used to mean reading documentation, working through tutorials to understand syntax, and designing it from scratch. From there, it was just me + sometimes a friend too, writing code, debugging, researching, and figuring things out through trial and error.
 
 ![Rock Paper Monster, the very first Android app I made — last updated Feb 20, 2015.](https://images.bradleydettmer.me/blog/rock-paper-monster-2015.png)
 
