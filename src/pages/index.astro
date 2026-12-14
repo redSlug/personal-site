@@ -12,11 +12,26 @@ import ProjectsShort from "../components/ProjectsShort.astro";
 <Layout title={SITE_TITLE} description={SITE_DESCRIPTION}>
   <Section>
     <H1>Hello, I'm Bradley</H1>
+    <!--
+      The original photo is 8192x5464 (1.8 MB). Astro resizes it at build time
+      into small WebP files (srcset), so browsers download only what they show:
+      about 28 KB on a laptop and up to about 75 KB on a sharp phone screen.
+      width/height reserve the space so nothing jumps, the background color is
+      a placeholder that shows at once, and fetchpriority/eager load it first
+      because it is the first thing on the page.
+    -->
     <Image
       src="https://bradley-dettmer.s3.us-east-2.amazonaws.com/bradley_copy.JPEG"
       alt="Bradley Dettmer in the forrest wearing a blue shirt"
-      class="image-transition"
-      inferSize={true}
+      class="image-transition hero-photo"
+      width={1088}
+      height={726}
+      widths={[400, 544, 800, 1088]}
+      sizes="(max-width: 576px) calc(100vw - 2rem), 544px"
+      format="webp"
+      loading="eager"
+      decoding="async"
+      fetchpriority="high"
     />
 
     <p>

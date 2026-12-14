@@ -26,7 +26,8 @@ export default defineConfig({
   adapter: vercel(),
   integrations: [mdx(), sitemap()],
   image: {
-    domains: ["images.bradleydettmer.me"],
+    // The S3 bucket holds the home page photo; listing it lets Astro resize it.
+    domains: ["images.bradleydettmer.me", "bradley-dettmer.s3.us-east-2.amazonaws.com"],
   },
   markdown: {
     rehypePlugins: [rehypeImageCaptions],
